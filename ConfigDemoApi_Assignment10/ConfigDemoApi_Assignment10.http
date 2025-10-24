@@ -1,0 +1,6 @@
+@ConfigDemoApi_Assignment10_HostAddress = http://localhost:5007
+
+GET {{ConfigDemoApi_Assignment10_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
